@@ -1,1 +1,0 @@
-# Rotacao-da-Terra
